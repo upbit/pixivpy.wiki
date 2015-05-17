@@ -410,10 +410,10 @@ Content-Length: 39209
 }
 ~~~
 
-## GET /v1/users/{uid}/favorite_works.json
+## GET /v1/users/{UID}/favorite_works.json
 
 ~~~
-GET https://public-api.secure.pixiv.net/v1/users/{uid}/favorite_works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&include_stats=true&page=1&include_work=true&publicity=public&profile_image_sizes=px_170x170%2Cpx_50x50&include_sanity_level=true&per_page=30 HTTP/1.1
+GET https://public-api.secure.pixiv.net/v1/users/{UID}/favorite_works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&include_stats=true&page=1&include_work=true&publicity=public&profile_image_sizes=px_170x170%2Cpx_50x50&include_sanity_level=true&per_page=30 HTTP/1.1
 Host: public-api.secure.pixiv.net
 Referer: http://spapi.pixiv.net/
 Authorization: Bearer xoHaFSeHLgp46Dep15ghSOw7YZZn65i8QUH1stTMZCM
@@ -506,6 +506,108 @@ Content-Length: 41091
         "per_page": 30, 
         "total": 97, 
         "pages": 4
+    }
+}
+~~~
+
+## GET /v1/users/{UID}/works.json
+
+~~~
+GET https://public-api.secure.pixiv.net/v1/users/{UID}/works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&include_stats=true&page=1&publicity=public&profile_image_sizes=px_170x170%2Cpx_50x50&per_page=30&include_sanity_level=true HTTP/1.1
+Host: public-api.secure.pixiv.net
+Referer: http://spapi.pixiv.net/
+Authorization: Bearer cv-lMG5B08uDKDoAFlyw7oZ24UELzW971IRgbcZD2dk
+Accept-Encoding: gzip, deflate
+Accept: */*
+Accept-Language: zh-cn
+Connection: keep-alive
+Proxy-Connection: keep-alive
+User-Agent: PixivIOSApp/5.6.0
+~~~
+
+~~~json
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sun, 17 May 2015 13:48:56 GMT
+Content-Type: application/json
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Content-Length: 37528
+
+{
+    "status": "success", 
+    "response": [
+        {
+            "id": 50392083, 
+            "title": "❤結月ゆかり❤", 
+            "caption": "r0yさんの新曲のイラストです❤
+
+【結月ゆかり】トワイライト【オリジナル曲】http://www.nicovideo.jp/watch/sm26262677
+
+みんなきいてくたさいねえええ〜", 
+            "tags": [
+                "VOCALOID", 
+                "結月ゆかり", 
+                "VOCALOID100users入り"
+            ], 
+            "tools": [
+                "Photoshop", 
+                "CLIP STUDIO PAINT"
+            ], 
+            "image_urls": {
+                "px_128x128": "http://i4.pixiv.net/c/128x128/img-master/img/2015/05/16/00/12/56/50392083_128x128.jpg", 
+                "px_480mw": "http://i4.pixiv.net/c/480x960/img-master/img/2015/05/16/00/12/56/50392083_480mw.jpg", 
+                "large": "http://i4.pixiv.net/img-original/img/2015/05/16/00/12/56/50392083_p0.jpg"
+            }, 
+            "width": 1920, 
+            "height": 1080, 
+            "stats": {
+                "scored_count": 324, 
+                "score": 3228, 
+                "views_count": 9463, 
+                "favorited_count": {
+                    "public": 388, 
+                    "private": 19
+                }, 
+                "commented_count": 6
+            }, 
+            "publicity": 0, 
+            "age_limit": "all-age", 
+            "created_time": "2015-05-16 00:12:56", 
+            "reuploaded_time": "2015-05-16 00:12:56", 
+            "user": {
+                "id": 1593279, 
+                "account": "vidaliu00", 
+                "name": "♡よつば♡", 
+                "is_following": false, 
+                "is_follower": false, 
+                "is_friend": false, 
+                "is_premium": null, 
+                "profile_image_urls": {
+                    "px_50x50": "http://i4.pixiv.net/img46/profile/vidaliu00/8782396_s.gif"
+                }, 
+                "stats": null, 
+                "profile": null
+            }, 
+            "is_manga": false, 
+            "is_liked": false, 
+            "favorite_id": 0, 
+            "page_count": 1, 
+            "book_style": "none", 
+            "type": "illustration", 
+            "metadata": null, 
+            "content_type": null, 
+            "sanity_level": "white"
+        }
+    ], 
+    "count": 28, 
+    "pagination": {
+        "previous": null, 
+        "next": null, 
+        "current": 1, 
+        "per_page": 30, 
+        "total": 28, 
+        "pages": 1
     }
 }
 ~~~
