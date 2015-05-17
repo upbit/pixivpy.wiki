@@ -409,3 +409,103 @@ Content-Length: 39209
     }
 }
 ~~~
+
+## GET /v1/users/{uid}/favorite_works.json
+
+~~~
+GET https://public-api.secure.pixiv.net/v1/users/{uid}/favorite_works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&include_stats=true&page=1&include_work=true&publicity=public&profile_image_sizes=px_170x170%2Cpx_50x50&include_sanity_level=true&per_page=30 HTTP/1.1
+Host: public-api.secure.pixiv.net
+Referer: http://spapi.pixiv.net/
+Authorization: Bearer xoHaFSeHLgp46Dep15ghSOw7YZZn65i8QUH1stTMZCM
+Accept-Encoding: gzip, deflate
+Accept: */*
+Accept-Language: zh-cn
+Connection: keep-alive
+Proxy-Connection: keep-alive
+User-Agent: PixivIOSApp/5.6.0
+~~~
+
+~~~json
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sun, 17 May 2015 13:39:53 GMT
+Content-Type: application/json
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Content-Length: 41091
+
+{
+    "status": "success", 
+    "response": [
+        {
+            "id": 1753024791, 
+            "comment": "", 
+            "tags": [ ], 
+            "publicity": "public", 
+            "work": {
+                "id": 37532161, 
+                "title": "リーゼリット姉 のNEET生活　", 
+                "caption": "リモコンが落ちたが··本当に徹底なNEETだろう！~  >ω<", 
+                "tags": [
+                    "Fate/kaleidliner", 
+                    "プリズマ☆イリヤ", 
+                    "リーゼリット", 
+                    "Fate", 
+                    "尻神様", 
+                    "ジーンズ脱げた", 
+                    "Fate1000users入り", 
+                    "leysritt"
+                ], 
+                "tools": [
+                    "Photoshop", 
+                    "SAI"
+                ], 
+                "image_urls": {
+                    "px_128x128": "http://i2.pixiv.net/img-inf/img/2013/08/04/00/02/17/37532161_128x128.jpg", 
+                    "px_480mw": "http://i2.pixiv.net/img78/img/cry19931123/mobile/37532161_480mw.jpg", 
+                    "large": "http://i2.pixiv.net/img78/img/cry19931123/37532161.jpg"
+                }, 
+                "width": 2915, 
+                "height": 1805, 
+                "stats": null, 
+                "publicity": 0, 
+                "age_limit": "all-age", 
+                "created_time": "2013-08-04 00:02:17", 
+                "reuploaded_time": "2013-08-04 00:02:17", 
+                "user": {
+                    "id": 3175442, 
+                    "account": "cry19931123", 
+                    "name": "蓬莱の半玄月", 
+                    "is_following": false, 
+                    "is_follower": false, 
+                    "is_friend": false, 
+                    "is_premium": null, 
+                    "profile_image_urls": {
+                        "px_50x50": "http://i2.pixiv.net/img78/profile/cry19931123/8737185_s.jpg"
+                    }, 
+                    "stats": null, 
+                    "profile": null
+                }, 
+                "is_manga": false, 
+                "is_liked": false, 
+                "favorite_id": 1753024791, 
+                "page_count": 1, 
+                "book_style": "none", 
+                "type": "illustration", 
+                "metadata": null, 
+                "content_type": null, 
+                "sanity_level": "semi_black"
+            }
+        }
+    ], 
+    "count": 30, 
+    "pagination": {
+        "previous": null, 
+        "next": 2, 
+        "current": 1, 
+        "per_page": 30, 
+        "total": 97, 
+        "pages": 4
+    }
+}
+~~~
