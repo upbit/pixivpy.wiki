@@ -1,4 +1,4 @@
-Sniffer
+Sniffer / [Sniffer2](https://github.com/upbit/pixivpy/wiki/sniffer2)
 -------------------------
 
 1. [/v1/ranking/all](#get-v1rankingall)
