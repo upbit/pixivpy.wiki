@@ -1,4 +1,4 @@
-Sniffer2
+[Sniffer](https://github.com/upbit/pixivpy/wiki/sniffer) / Sniffer2
 ================
 
 ## POST /me/favorite_works
