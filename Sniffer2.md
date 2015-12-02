@@ -154,3 +154,50 @@ Vary: Accept-Encoding
 
 {"status":"success","response":[],"count":0}
 ~~~
+
+## [GET /me/following/works](https://github.com/upbit/pixivpy/wiki/sniffer#get-v1mefollowingworksjson) (new -> Follow)
+
+## GET /me/friends/works (new -> My pixiv)
+
+~~~
+GET https://public-api.secure.pixiv.net/v1/me/friends/works.json?include_sanity_level=true&profile_image_sizes=px_170x170%2Cpx_50x50&per_page=30&include_stats=true&image_sizes=px_128x128%2Cpx_480mw%2Clarge&page=1 HTTP/1.1
+Host: public-api.secure.pixiv.net
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+Accept: */*
+User-Agent: PixivIOSApp/5.8.3
+Authorization: Bearer nGdPJ7Yc-F_rfxk2J5mY0rKgNEYlSFi_2LiBMR_pZXg
+Referer: http://spapi.pixiv-app.net/
+Accept-Language: en-us
+~~~
+
+## GET /works (new -> Everyone)
+
+~~~
+GET https://public-api.secure.pixiv.net/v1/works.json?include_sanity_level=true&profile_image_sizes=px_170x170%2Cpx_50x50&per_page=30&include_stats=true&image_sizes=px_128x128%2Cpx_480mw%2Clarge&page=1 HTTP/1.1
+Host: public-api.secure.pixiv.net
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+Accept: */*
+User-Agent: PixivIOSApp/5.8.3
+Authorization: Bearer nGdPJ7Yc-F_rfxk2J5mY0rKgNEYlSFi_2LiBMR_pZXg
+Referer: http://spapi.pixiv-app.net/
+Accept-Language: en-us
+~~~
+
+## GET /me/feeds (new -> Activity)
+
+~~~
+GET https://public-api.secure.pixiv.net/v1/me/feeds.json?type=touch_nottext&relation=all&show_r18=1 HTTP/1.1
+Host: public-api.secure.pixiv.net
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+Accept: */*
+User-Agent: PixivIOSApp/5.8.3
+Authorization: Bearer nGdPJ7Yc-F_rfxk2J5mY0rKgNEYlSFi_2LiBMR_pZXg
+Referer: http://spapi.pixiv-app.net/
+Accept-Language: en-us
+~~~
