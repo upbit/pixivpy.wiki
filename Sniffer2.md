@@ -9,7 +9,7 @@
 1. [GET /me/following/works](#get-mefollowingworks-new---follow)
 1. [GET /me/friends/works](#get-mefriendsworks-new---my-pixiv)
 1. [GET /works](#get-works-new---everyone)
-1. [GET /me/feeds](#sniffer2#get-mefeeds-new---activity)
+1. [GET /me/feeds](#get-mefeeds-new---activity)
 
 ## POST /me/favorite_works
 
