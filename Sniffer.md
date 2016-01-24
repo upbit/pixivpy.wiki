@@ -1,12 +1,12 @@
 Sniffer / [Sniffer2](https://github.com/upbit/pixivpy/wiki/sniffer2)
--------------------------
+====================
 
-1. [/v1/ranking/all](#get-v1rankingall)
-1. [/v1/me/following/works.json](#get-v1mefollowingworksjson)
-1. [/v1/trends/works.json](#get-v1trendsworksjson)
-1. [/v1/search/works.json](#get-v1searchworksjson)
-1. [/v1/users/{UID}/favorite_works.json](#get-v1usersuidfavorite_worksjson)
-1. [/v1/users/{UID}/works.json](#get-v1usersuidworksjson)
+1. [/ranking/all](#get-v1rankingall)
+1. [/me/following/works.json](#get-v1mefollowingworksjson)
+1. [/trends/works.json](#get-v1trendsworksjson)
+1. [/search/works.json](#get-v1searchworksjson)
+1. [/users/{UID}/favorite_works.json](#get-v1usersuidfavorite_worksjson)
+1. [/users/{UID}/works.json](#get-v1usersuidworksjson)
 
 ## GET /v1/ranking/all
 
