@@ -18,8 +18,8 @@
 1. Past-R18 Weekly：`date=2016-07-08&filter=for_ios&mode=week_r18`
 1. Past-R18G Weekly：`date=2016-07-08&filter=for_ios&mode=week_r18g`
 
-漫画 `https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=day_manga`
-小说 `https://app-api.pixiv.net/v1/novel/ranking?mode=day`
+* 漫画 `https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=day_manga`
+* 小说 `https://app-api.pixiv.net/v1/novel/ranking?mode=day`
 
 ### 为你推荐
 
