@@ -174,3 +174,20 @@ Vary: Accept-Encoding
 
 1. 指定用户的收藏：`https://app-api.pixiv.net/v1/user/bookmarks/illust?user_id=660788&restrict=public&filter=for_ios`
 1. 指定用户的收藏（小说）：`https://app-api.pixiv.net/v1/user/bookmarks/novel?user_id=660788&restrict=public`
+
+### 图片查询
+
+~~~
+GET https://i.pximg.net/c/600x1200_90/img-master/img/2016/05/26/00/14/47/57065990_p0_master1200.jpg HTTP/1.1
+Host: i.pximg.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.0.2
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Referer: https://app-api.pixiv.net/
+App-Version: 6.0.4
+Accept-Language: zh-cn
+~~~
