@@ -93,3 +93,9 @@ Vary: Accept-Encoding
 
 1. 按更新顺序：`https://app-api.pixiv.net/v1/search/illust?search_target=partial_match_for_tags&sort=date_desc&word=%E5%B0%91%E5%A5%B3&filter=for_ios`
 1. 按旧到新顺序：`GET https://app-api.pixiv.net/v1/search/illust?search_target=partial_match_for_tags&sort=date_asc&word=%E5%B0%91%E5%A5%B3&filter=for_ios`
+
+### 搜索(旧版)
+
+1. 按照新顺序：`https://public-api.secure.pixiv.net/v1/search/works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&period=all&include_stats=true&page=1&order=desc&q=%E5%A5%B3%E3%81%AE%E5%AD%90&sort=date&profile_image_sizes=px_170x170%2Cpx_50x50&mode=exact_tag&include_sanity_level=true&per_page=30`
+1. 旧顺序：`https://public-api.secure.pixiv.net/v1/search/works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&period=all&include_stats=true&page=1&order=asc&q=%E5%A5%B3%E3%81%AE%E5%AD%90&sort=date&profile_image_sizes=px_170x170%2Cpx_50x50&mode=exact_tag&include_sanity_level=true&per_page=30`
+1. **人气顺序**：`https://public-api.secure.pixiv.net/v1/search/works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&period=all&include_stats=true&page=1&order=desc&q=%E5%A5%B3%E3%81%AE%E5%AD%90&sort=popular&profile_image_sizes=px_170x170%2Cpx_50x50&mode=exact_tag&include_sanity_level=true&per_page=30`
