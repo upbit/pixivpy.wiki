@@ -192,6 +192,105 @@ App-Version: 6.0.4
 Accept-Language: zh-cn
 ~~~
 
+### 相关列表
+
+~~~
+GET https://app-api.pixiv.net/v1/illust/related?illust_id=57065990&filter=for_ios HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.0.2
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 15:06:48 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 62107
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{
+    "illusts": [
+        {
+            "id": 50110785, 
+            "title": "水着こすみ", 
+            "type": "illust", 
+            "image_urls": {
+                "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2015/04/30/20/21/08/50110785_p0_square1200.jpg", 
+                "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2015/04/30/20/21/08/50110785_p0_master1200.jpg", 
+                "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2015/04/30/20/21/08/50110785_p0_master1200.jpg"
+            }, 
+            "caption": "コミ1新刊用のイラストです<br />横乳から脇にかけて塗ってる時間が最高に楽しい", 
+            "restrict": 0, 
+            "user": {
+                "id": 47406, 
+                "name": "煎路（せんじ）", 
+                "account": "qcb3s9xr", 
+                "profile_image_urls": {
+                    "medium": "https://i1.pixiv.net/img05/profile/qcb3s9xr/9041950.jpg"
+                }, 
+                "is_followed": false
+            }, 
+            "tags": [
+                {
+                    "name": "オリジナル"
+                }, 
+                {
+                    "name": "孤島ちゃんねる"
+                }, 
+                {
+                    "name": "水着"
+                }, 
+                {
+                    "name": "挟まれたい谷間"
+                }, 
+                {
+                    "name": "女の子"
+                }, 
+                {
+                    "name": "ビキニ"
+                }, 
+                {
+                    "name": "おっぱい"
+                }, 
+                {
+                    "name": "おへそ"
+                }, 
+                {
+                    "name": "金髪"
+                }
+            ], 
+            "tools": [
+                "Photoshop", 
+                "SAI"
+            ], 
+            "create_date": "2015-04-30T20:21:08+09:00", 
+            "page_count": 1, 
+            "width": 567, 
+            "height": 800, 
+            "sanity_level": 2, 
+            "meta_single_page": {
+                "original_image_url": "https://i2.pixiv.net/img-original/img/2015/04/30/20/21/08/50110785_p0.jpg"
+            }, 
+            "meta_pages": [ ], 
+            "total_view": 38050, 
+            "total_bookmarks": 2728, 
+            "is_bookmarked": false, 
+            "visible": true
+        }
+    ], 
+    "next_url": "https://app-api.pixiv.net/v1/illust/related?illust_id=57065990&filter=for_ios&seed_illust_ids=53870257%2C54106899%2C57575769%2C50570076%2C56561969%2C56155587%2C52449428%2C57150551%2C53420776%2C57012459%2C57728098%2C57065617%2C57284644%2C46955238%2C50110785%2C56175842%2C56557178%2C57698476%2C55716084%2C57798791"
+}
+~~~
+
 ### 评论列表
 
 ~~~
