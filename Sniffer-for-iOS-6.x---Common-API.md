@@ -75,7 +75,100 @@ PS：近期恶意用户略多，故暂不接受好友申请，见谅。",
 
 ### 用户 - 收藏列表
 
-1. 收藏列表翻页：`https://app-api.pixiv.net/v1/user/illusts?user_id=660788&filter=for_ios&type=illust&offset=30`
+~~~
+GET https://app-api.pixiv.net/v1/user/illusts?user_id=660788&filter=for_ios&type=illust&offset=30 HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.0.2
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 14:48:50 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 48472
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{
+    "illusts": [
+        {
+            "id": 56585648, 
+            "title": "-残月桥-", 
+            "type": "illust", 
+            "image_urls": {
+                "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/04/29/03/33/27/56585648_p0_square1200.jpg", 
+                "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/04/29/03/33/27/56585648_p0_master1200.jpg", 
+                "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/04/29/03/33/27/56585648_p0_master1200.jpg"
+            }, 
+            "caption": "", 
+            "restrict": 0, 
+            "user": {
+                "id": 660788, 
+                "name": "swd3e2", 
+                "account": "swd3e2", 
+                "profile_image_urls": {
+                    "medium": "https://i3.pixiv.net/user-profile/img/2016/03/24/22/59/20/10710018_5f0becdb366368a8ffd34ca47839a0a2_170.png"
+                }, 
+                "is_followed": true
+            }, 
+            "tags": [
+                {
+                    "name": "落書き"
+                }, 
+                {
+                    "name": "pixivファンタジアT"
+                }, 
+                {
+                    "name": "オリジナル"
+                }, 
+                {
+                    "name": "王の間の決戦【青】"
+                }, 
+                {
+                    "name": "タイガ"
+                }, 
+                {
+                    "name": "PFT新津新天地編"
+                }, 
+                {
+                    "name": "新津百景"
+                }, 
+                {
+                    "name": "ピクファン1000users入り"
+                }
+            ], 
+            "tools": [
+                "Photoshop", 
+                "SAI"
+            ], 
+            "create_date": "2016-04-29T03:33:27+09:00", 
+            "page_count": 1, 
+            "width": 1403, 
+            "height": 702, 
+            "sanity_level": 2, 
+            "meta_single_page": {
+                "original_image_url": "https://i1.pixiv.net/img-original/img/2016/04/29/03/33/27/56585648_p0.jpg"
+            }, 
+            "meta_pages": [ ], 
+            "total_view": 53181, 
+            "total_bookmarks": 1347, 
+            "is_bookmarked": false, 
+            "visible": true, 
+            "total_comments": 21
+        }
+    ], 
+    "next_url": "https://app-api.pixiv.net/v1/user/illusts?user_id=660788&filter=for_ios&type=illust&offset=60"
+}
+~~~
 
 ### 用户 - 收藏
 
