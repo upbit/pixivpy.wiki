@@ -191,3 +191,60 @@ Referer: https://app-api.pixiv.net/
 App-Version: 6.0.4
 Accept-Language: zh-cn
 ~~~
+
+### 评论列表
+
+~~~
+GET https://app-api.pixiv.net/v1/illust/comments?illust_id=57065990 HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.0.2
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 15:04:05 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 8912
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{
+    "total_comments": 0, 
+    "comments": [
+        {
+            "id": 58189539, 
+            "comment": "少年、お前は才気、私は海辺に行きましょう", 
+            "date": "2016-06-24T00:30:51+09:00", 
+            "user": {
+                "id": 18824808, 
+                "name": "o_ocjh", 
+                "profile_image_urls": {
+                    "medium": "https://source.pixiv.net/common/images/no_profile.png"
+                }
+            }
+        }, 
+        {
+            "id": 57836280, 
+            "comment": "(love2)好棒", 
+            "date": "2016-06-11T20:17:08+09:00", 
+            "user": {
+                "id": 11120828, 
+                "name": "小明菌", 
+                "profile_image_urls": {
+                    "medium": "https://source.pixiv.net/common/images/no_profile.png"
+                }
+            }
+        }
+    ], 
+    "next_url": "https://app-api.pixiv.net/v1/illust/comments?illust_id=57065990&offset=30&include_total_comments=false"
+}
+~~~
