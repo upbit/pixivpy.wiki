@@ -445,3 +445,43 @@ Vary: Accept-Encoding
 
 {"users":[]}
 ~~~
+
+### Add/Del Following
+
+~~~
+POST https://app-api.pixiv.net/v1/user/follow/add HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Proxy-Connection: keep-alive
+App-OS: ios
+Accept-Language: zh-cn
+Accept-Encoding: gzip, deflate
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 30
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Connection: keep-alive
+App-OS-Version: 9.0.2
+
+user_id=660788&restrict=public
+~~~
+
+~~~
+POST https://app-api.pixiv.net/v1/user/follow/delete HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Proxy-Connection: keep-alive
+App-OS: ios
+Accept-Language: zh-cn
+Accept-Encoding: gzip, deflate
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 14
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Connection: keep-alive
+App-OS-Version: 9.0.2
+
+user_id=660788
+~~~
