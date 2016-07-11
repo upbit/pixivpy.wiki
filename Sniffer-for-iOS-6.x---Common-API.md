@@ -1,6 +1,6 @@
 # Sniffer for iOS 6.x - Common API
 
-### 用户 - 作品详情
+### 用户 - 详情
 
 ~~~
 GET https://app-api.pixiv.net/v1/user/detail?user_id=660788&filter=for_ios HTTP/1.1
@@ -72,6 +72,10 @@ PS：近期恶意用户略多，故暂不接受好友申请，见谅。",
     }
 }
 ~~~
+
+### 用户 - 收藏列表
+
+1. 收藏列表翻页：`https://app-api.pixiv.net/v1/user/illusts?user_id=660788&filter=for_ios&type=illust&offset=30`
 
 ### 用户 - 收藏
 
