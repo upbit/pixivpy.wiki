@@ -1,5 +1,21 @@
 # Sniffer for iOS 6.x - Home Tab
 
+### Rankings
+
+1. 每日：`https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=day`
+1. 男性向：`https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=day_male`
+1. Past-男性向：`https://app-api.pixiv.net/v1/illust/ranking?date=2016-07-08&filter=for_ios&mode=day_male`
+1. 女性向：`https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=day_female`
+1. 原创：`https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=week_original`
+1. 新人：`https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=week_rookie`
+1. 每周：`https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=week`
+1. 每月：`https://app-api.pixiv.net/v1/illust/ranking?filter=for_ios&mode=month`
+1. Past：`https://app-api.pixiv.net/v1/illust/ranking?date=2016-07-09&filter=for_ios&mode=day`
+1. Past-R18 Daily：`https://app-api.pixiv.net/v1/illust/ranking?date=2016-07-08&filter=for_ios&mode=day_r18`
+1. Past-R18 Male：`https://app-api.pixiv.net/v1/illust/ranking?date=2016-07-08&filter=for_ios&mode=day_male_r18`
+1. Past-R18 Weekly：`https://app-api.pixiv.net/v1/illust/ranking?date=2016-07-08&filter=for_ios&mode=week_r18`
+1. Past-R18G Weekly：`https://app-api.pixiv.net/v1/illust/ranking?date=2016-07-08&filter=for_ios&mode=week_r18g`
+
 ### 为你推荐
 
 ~~~
