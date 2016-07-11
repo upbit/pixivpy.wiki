@@ -347,3 +347,65 @@ Vary: Accept-Encoding
     "next_url": "https://app-api.pixiv.net/v1/illust/comments?illust_id=57065990&offset=30&include_total_comments=false"
 }
 ~~~
+
+### Add/Del Illust Bookmarks (Like)
+
+~~~
+POST https://app-api.pixiv.net/v1/illust/bookmark/add HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Proxy-Connection: keep-alive
+App-OS: ios
+Accept-Language: zh-cn
+Accept-Encoding: gzip, deflate
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 34
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Connection: keep-alive
+App-OS-Version: 9.0.2
+
+illust_id=57065990&restrict=public
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 15:09:43 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 2
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{}
+~~~
+
+~~~
+POST https://app-api.pixiv.net/v1/illust/bookmark/delete HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Proxy-Connection: keep-alive
+App-OS: ios
+Accept-Language: zh-cn
+Accept-Encoding: gzip, deflate
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 18
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Connection: keep-alive
+App-OS-Version: 9.0.2
+
+illust_id=57065990
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 15:09:46 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 2
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{}
+~~~
