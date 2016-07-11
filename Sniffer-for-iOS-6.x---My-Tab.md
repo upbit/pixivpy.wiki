@@ -1,3 +1,4 @@
+# Sniffer for iOS 6.x - My Tab
 
 ### 你的 - 你的作品
 
@@ -28,6 +29,10 @@ Vary: Accept-Encoding
 ~~~
 
 ### 你的 - 收集
+
+1. 插画·漫画：`https://app-api.pixiv.net/v1/user/bookmarks/illust?user_id=4102577&restrict=public`
+1. 插画·漫画（私有）：`https://app-api.pixiv.net/v1/user/bookmarks/illust?user_id=4102577&restrict=private`
+1. 小说：`https://app-api.pixiv.net/v1/user/bookmarks/novel?user_id=4102577&restrict=public`
 
 ~~~
 GET https://app-api.pixiv.net/v1/user/bookmarks/illust?user_id=4102577&restrict=public HTTP/1.1
@@ -101,74 +106,38 @@ Vary: Accept-Encoding
             "total_bookmarks": 1501, 
             "is_bookmarked": true, 
             "visible": true
-        }, 
-        {
-            "id": 41129542, 
-            "title": "01", 
-            "type": "illust", 
-            "image_urls": {
-                "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2014/01/23/16/01/13/41129542_p0_square1200.jpg", 
-                "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2014/01/23/16/01/13/41129542_p0_master1200.jpg", 
-                "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2014/01/23/16/01/13/41129542_p0_master1200.jpg"
-            }, 
-            "caption": "一次只要【喂……", 
-            "restrict": 0, 
-            "user": {
-                "id": 418969, 
-                "name": "TID", 
-                "account": "tidsean", 
-                "profile_image_urls": {
-                    "medium": "https://i2.pixiv.net/user-profile/img/2016/05/28/21/06/03/10990681_57adc43f0fedc0eac08a17fd07e3663a_170.png"
-                }, 
-                "is_followed": true
-            }, 
-            "tags": [
-                {
-                    "name": "初音ミク"
-                }, 
-                {
-                    "name": "Vocaloid"
-                }, 
-                {
-                    "name": "おへそ"
-                }, 
-                {
-                    "name": "防御力の高い前髪"
-                }, 
-                {
-                    "name": "裸足"
-                }, 
-                {
-                    "name": "髪ブラ"
-                }, 
-                {
-                    "name": "VOCALOID1000users入り"
-                }, 
-                {
-                    "name": "お腹"
-                }
-            ], 
-            "tools": [
-                "Photoshop", 
-                "SAI"
-            ], 
-            "create_date": "2014-01-23T16:01:13+09:00", 
-            "page_count": 1, 
-            "width": 1000, 
-            "height": 1347, 
-            "sanity_level": 6, 
-            "meta_single_page": {
-                "original_image_url": "https://i3.pixiv.net/img-original/img/2014/01/23/16/01/13/41129542_p0.png"
-            }, 
-            "meta_pages": [ ], 
-            "total_view": 55768, 
-            "total_bookmarks": 2199, 
-            "is_bookmarked": true, 
-            "visible": true
         }
     ], 
     "next_url": "https://app-api.pixiv.net/v1/user/bookmarks/illust?user_id=4102577&restrict=public&max_bookmark_id=1175565391"
 }
+~~~
+
+### 你的 - 书签
+
+~~~
+GET https://app-api.pixiv.net/v1/novel/markers HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.0.2
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 14:31:24 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 29
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{"novels":[],"next_url":null}
 ~~~
 
 ### 你的 - 设置/黑名单用户
