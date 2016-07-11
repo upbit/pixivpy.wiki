@@ -140,6 +140,284 @@ Vary: Accept-Encoding
 {"novels":[],"next_url":null}
 ~~~
 
+### 你的 - Following
+
+~~~
+GET https://app-api.pixiv.net/v1/user/following?user_id=4102577&restrict=public HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.0.2
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 14:33:27 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 220347
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{
+    "user_previews": [
+        {
+            "user": {
+                "id": 660788, 
+                "name": "swd3e2", 
+                "account": "swd3e2", 
+                "profile_image_urls": {
+                    "medium": "https://i3.pixiv.net/user-profile/img/2016/03/24/22/59/20/10710018_5f0becdb366368a8ffd34ca47839a0a2_170.png"
+                }, 
+                "comment": "遇事不快发个图。
+PS：近期恶意用户略多，故暂不接受好友申请，见谅。", 
+                "is_followed": true
+            }, 
+            "illusts": [
+                {
+                    "id": 57792932, 
+                    "title": "D：", 
+                    "type": "illust", 
+                    "image_urls": {
+                        "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/07/08/00/00/16/57792932_p0_square1200.jpg", 
+                        "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/08/00/00/16/57792932_p0_master1200.jpg", 
+                        "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/07/08/00/00/16/57792932_p0_master1200.jpg"
+                    }, 
+                    "caption": "", 
+                    "restrict": 0, 
+                    "user": {
+                        "id": 660788, 
+                        "name": "swd3e2", 
+                        "account": "swd3e2", 
+                        "profile_image_urls": {
+                            "medium": "https://i3.pixiv.net/user-profile/img/2016/03/24/22/59/20/10710018_5f0becdb366368a8ffd34ca47839a0a2_170.png"
+                        }, 
+                        "is_followed": true
+                    }, 
+                    "tags": [
+                        {
+                            "name": "ディーグレイマン"
+                        }, 
+                        {
+                            "name": "D.Gray-man"
+                        }, 
+                        {
+                            "name": "アレン"
+                        }, 
+                        {
+                            "name": "アレン・ウォーカー"
+                        }, 
+                        {
+                            "name": "ネア"
+                        }, 
+                        {
+                            "name": "Dグレ1000users入り"
+                        }
+                    ], 
+                    "tools": [
+                        "Photoshop", 
+                        "SAI"
+                    ], 
+                    "create_date": "2016-07-08T00:00:16+09:00", 
+                    "page_count": 1, 
+                    "width": 980, 
+                    "height": 1610, 
+                    "sanity_level": 2, 
+                    "meta_single_page": {
+                        "original_image_url": "https://i1.pixiv.net/img-original/img/2016/07/08/00/00/16/57792932_p0.jpg"
+                    }, 
+                    "meta_pages": [ ], 
+                    "total_view": 44656, 
+                    "total_bookmarks": 3182, 
+                    "is_bookmarked": false, 
+                    "visible": true
+                }, 
+                {
+                    "id": 57707529, 
+                    "title": "RE:0", 
+                    "type": "illust", 
+                    "image_urls": {
+                        "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/07/03/00/00/09/57707529_p0_square1200.jpg", 
+                        "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/03/00/00/09/57707529_p0_master1200.jpg", 
+                        "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/07/03/00/00/09/57707529_p0_master1200.jpg"
+                    }, 
+                    "caption": "2小时速涂<br />PS：发图只为交流用，有实际意义的建议大欢迎，但诸如刷“国人真多XXX”之类的歧视性评论一经发现立刻拉黑，抱歉。", 
+                    "restrict": 0, 
+                    "user": {
+                        "id": 660788, 
+                        "name": "swd3e2", 
+                        "account": "swd3e2", 
+                        "profile_image_urls": {
+                            "medium": "https://i3.pixiv.net/user-profile/img/2016/03/24/22/59/20/10710018_5f0becdb366368a8ffd34ca47839a0a2_170.png"
+                        }, 
+                        "is_followed": true
+                    }, 
+                    "tags": [
+                        {
+                            "name": "女の子"
+                        }, 
+                        {
+                            "name": "Re:ゼロから始める異世界生活"
+                        }, 
+                        {
+                            "name": "エミリア"
+                        }, 
+                        {
+                            "name": "レム"
+                        }, 
+                        {
+                            "name": "レム(リゼロ)"
+                        }, 
+                        {
+                            "name": "ラム"
+                        }, 
+                        {
+                            "name": "ラム(リゼロ)"
+                        }, 
+                        {
+                            "name": "リゼロ10000users入り"
+                        }
+                    ], 
+                    "tools": [
+                        "Photoshop", 
+                        "SAI"
+                    ], 
+                    "create_date": "2016-07-03T00:00:09+09:00", 
+                    "page_count": 1, 
+                    "width": 1890, 
+                    "height": 1134, 
+                    "sanity_level": 2, 
+                    "meta_single_page": {
+                        "original_image_url": "https://i2.pixiv.net/img-original/img/2016/07/03/00/00/09/57707529_p0.jpg"
+                    }, 
+                    "meta_pages": [ ], 
+                    "total_view": 138906, 
+                    "total_bookmarks": 11681, 
+                    "is_bookmarked": false, 
+                    "visible": true
+                }, 
+                {
+                    "id": 57687478, 
+                    "title": "-天秤の決意-", 
+                    "type": "illust", 
+                    "image_urls": {
+                        "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/07/02/00/00/36/57687478_p0_square1200.jpg", 
+                        "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/02/00/00/36/57687478_p0_master1200.jpg", 
+                        "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/07/02/00/00/36/57687478_p0_master1200.jpg"
+                    }, 
+                    "caption": "「我的要求只有一个，公平。」", 
+                    "restrict": 0, 
+                    "user": {
+                        "id": 660788, 
+                        "name": "swd3e2", 
+                        "account": "swd3e2", 
+                        "profile_image_urls": {
+                            "medium": "https://i3.pixiv.net/user-profile/img/2016/03/24/22/59/20/10710018_5f0becdb366368a8ffd34ca47839a0a2_170.png"
+                        }, 
+                        "is_followed": true
+                    }, 
+                    "tags": [
+                        {
+                            "name": "女の子"
+                        }, 
+                        {
+                            "name": "Re:ゼロから始める異世界生活"
+                        }, 
+                        {
+                            "name": "エミリア"
+                        }, 
+                        {
+                            "name": "リゼロ5000users入り"
+                        }
+                    ], 
+                    "tools": [
+                        "Photoshop", 
+                        "SAI"
+                    ], 
+                    "create_date": "2016-07-02T00:00:36+09:00", 
+                    "page_count": 1, 
+                    "width": 1134, 
+                    "height": 2120, 
+                    "sanity_level": 2, 
+                    "meta_single_page": {
+                        "original_image_url": "https://i3.pixiv.net/img-original/img/2016/07/02/00/00/36/57687478_p0.jpg"
+                    }, 
+                    "meta_pages": [ ], 
+                    "total_view": 81877, 
+                    "total_bookmarks": 6740, 
+                    "is_bookmarked": false, 
+                    "visible": true
+                }
+            ], 
+            "novels": [ ]
+        }
+    ], 
+    "next_url": "https://app-api.pixiv.net/v1/user/following?user_id=4102577&restrict=public&offset=30"
+}
+~~~
+
+### 你的 - Followers
+
+~~~
+GET https://app-api.pixiv.net/v1/user/follower?user_id=4102577&filter=for_ios HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.0.2
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 14:41:04 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 36
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{"user_previews":[],"next_url":null}
+~~~
+
+### 你的 - 好P友
+
+~~~
+GET https://app-api.pixiv.net/v1/user/mypixiv?user_id=4102577 HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.0.2
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
+App-Version: 6.0.4
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 11 Jul 2016 14:41:29 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 36
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{"user_previews":[],"next_url":null}
+~~~
+
 ### 你的 - 设置/黑名单用户
 
 ~~~
