@@ -112,3 +112,7 @@ Vary: Accept-Encoding
 1. 插画：`https://app-api.pixiv.net/v1/illust/new?content_type=illust&filter=for_ios`
 1. 漫画：`https://app-api.pixiv.net/v1/illust/new?content_type=manga&filter=for_ios`
 1. 小说：`https://app-api.pixiv.net/v1/novel/new`
+
+### New from My pixiv
+
+1. `https://app-api.pixiv.net/v1/novel/mypixiv`
