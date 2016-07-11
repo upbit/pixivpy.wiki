@@ -115,4 +115,5 @@ Vary: Accept-Encoding
 
 ### New from My pixiv
 
-1. `https://app-api.pixiv.net/v1/novel/mypixiv`
+1. 插画·漫画：`https://app-api.pixiv.net/v2/illust/mypixiv`
+1. 小说：`https://app-api.pixiv.net/v1/novel/mypixiv`
