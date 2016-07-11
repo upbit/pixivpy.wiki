@@ -2,7 +2,17 @@ Welcome to the pixivpy wiki!
 
 ## TO-DO
 
+### 5.x API
+
 - [x] [Sniffer new **Public API**](./sniffer)
 - [x] [Sniffer 2 for **Public API**](./sniffer2)
 - [x] [Add new PAPI to PixivPy](https://github.com/upbit/pixivpy/blob/d0b857cf86d5ded290d16d94854690286ad8c0bf/pixivpy3/api.py#L104)
 - [x] [Release search / tag search APIs](https://github.com/upbit/pixivpy/blob/d0b857cf86d5ded290d16d94854690286ad8c0bf/pixivpy3/api.py#L330)
+
+### 6.x API
+
+- [x] [Sniffer for iOS 6.x - New Tab](./Sniffer-for-iOS-6.x---Common-API)
+- [x] [Sniffer for iOS 6.x - Home Tab](./Sniffer-for-iOS-6.x---Home-Tab)
+- [x] [Sniffer for iOS 6.x - Search Tab](./Sniffer-for-iOS-6.x---Search-Tab)
+- [x] [Sniffer for iOS 6.x - New Tab](./Sniffer-for-iOS-6.x---New-Tab)
+- [x] [Sniffer for iOS 6.x - My Tab](./Sniffer-for-iOS-6.x---My-Tab)
