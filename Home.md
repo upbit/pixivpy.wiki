@@ -11,8 +11,9 @@ Welcome to the pixivpy wiki!
 
 ### 6.x API
 
-- [x] [Sniffer for iOS 6.x - New Tab](./Sniffer-for-iOS-6.x---Common-API)
+- [x] [Sniffer for iOS 6.x - Common API](./Sniffer-for-iOS-6.x---Common-API)
 - [x] [Sniffer for iOS 6.x - Home Tab](./Sniffer-for-iOS-6.x---Home-Tab)
 - [x] [Sniffer for iOS 6.x - Search Tab](./Sniffer-for-iOS-6.x---Search-Tab)
 - [x] [Sniffer for iOS 6.x - New Tab](./Sniffer-for-iOS-6.x---New-Tab)
 - [x] [Sniffer for iOS 6.x - My Tab](./Sniffer-for-iOS-6.x---My-Tab)
+- [ ] Release iOS 6.0.4 / app-api
