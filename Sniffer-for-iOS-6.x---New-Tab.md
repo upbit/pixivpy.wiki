@@ -1,4 +1,4 @@
-# Sniffer for iOS 6.x - New
+# Sniffer for iOS 6.x - New Tab
 
 ### 关注用户的新作
 
