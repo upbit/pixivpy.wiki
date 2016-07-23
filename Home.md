@@ -16,4 +16,4 @@ Welcome to the pixivpy wiki!
 - [x] [Sniffer for iOS 6.x - Search Tab](./Sniffer-for-iOS-6.x---Search-Tab)
 - [x] [Sniffer for iOS 6.x - New Tab](./Sniffer-for-iOS-6.x---New-Tab)
 - [x] [Sniffer for iOS 6.x - My Tab](./Sniffer-for-iOS-6.x---My-Tab)
-- [x] Release iOS 6.0.x / [app-api](https://github.com/upbit/pixivpy/blob/master/pixivpy3/api.py#L395)
+- [x] [Release iOS 6.0.x / app-api](https://github.com/upbit/pixivpy/blob/master/pixivpy3/api.py#L395)
