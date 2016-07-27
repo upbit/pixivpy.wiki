@@ -6,15 +6,14 @@
 GET https://app-api.pixiv.net/v1/user/detail?user_id=660788&filter=for_ios HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
-Accept-Encoding: gzip, deflate
 Connection: keep-alive
 Proxy-Connection: keep-alive
-App-OS-Version: 9.0.2
+App-OS-Version: 9.3.3
 App-OS: ios
-User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
-Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
-App-Version: 6.0.4
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
 Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
 
 HTTP/1.1 200 OK
 Server: nginx
@@ -79,15 +78,14 @@ PS：近期恶意用户略多，故暂不接受好友申请，见谅。",
 GET https://app-api.pixiv.net/v1/user/illusts?user_id=660788&filter=for_ios&type=illust&offset=30 HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
-Accept-Encoding: gzip, deflate
 Connection: keep-alive
 Proxy-Connection: keep-alive
-App-OS-Version: 9.0.2
+App-OS-Version: 9.3.3
 App-OS: ios
-User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
-Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
-App-Version: 6.0.4
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
 Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
 
 HTTP/1.1 200 OK
 Server: nginx
@@ -198,15 +196,14 @@ Accept-Language: zh-cn
 GET https://app-api.pixiv.net/v1/illust/related?illust_id=57065990&filter=for_ios HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
-Accept-Encoding: gzip, deflate
 Connection: keep-alive
 Proxy-Connection: keep-alive
-App-OS-Version: 9.0.2
+App-OS-Version: 9.3.3
 App-OS: ios
-User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
-Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
-App-Version: 6.0.4
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
 Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
 
 HTTP/1.1 200 OK
 Server: nginx
@@ -297,15 +294,14 @@ Vary: Accept-Encoding
 GET https://app-api.pixiv.net/v1/illust/comments?illust_id=57065990 HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
-Accept-Encoding: gzip, deflate
 Connection: keep-alive
 Proxy-Connection: keep-alive
-App-OS-Version: 9.0.2
+App-OS-Version: 9.3.3
 App-OS: ios
-User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
-Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
-App-Version: 6.0.4
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
 Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
 
 HTTP/1.1 200 OK
 Server: nginx
