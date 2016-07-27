@@ -6,15 +6,14 @@
 GET https://app-api.pixiv.net/v1/trending-tags/illust?filter=for_ios HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
-Accept-Encoding: gzip, deflate
 Connection: keep-alive
 Proxy-Connection: keep-alive
-App-OS-Version: 9.0.2
+App-OS-Version: 9.3.3
 App-OS: ios
-User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
-Authorization: Bearer NW--szFMmKc6DuLtXI7tc6y2p3absiP3EqjUbasCy0k
-App-Version: 6.0.4
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
 Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
 
 HTTP/1.1 200 OK
 Server: nginx
@@ -91,11 +90,200 @@ Vary: Accept-Encoding
 
 ### 搜索 - 少女
 
-1. 按更新顺序：`https://app-api.pixiv.net/v1/search/illust?search_target=partial_match_for_tags&sort=date_desc&word=%E5%B0%91%E5%A5%B3&filter=for_ios`
-1. 按旧到新顺序：`GET https://app-api.pixiv.net/v1/search/illust?search_target=partial_match_for_tags&sort=date_asc&word=%E5%B0%91%E5%A5%B3&filter=for_ios`
+~~~
+GET https://app-api.pixiv.net/v1/search/illust?search_target=partial_match_for_tags&sort=date_desc&word=emt&filter=for_ios HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.3.3
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
+Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Wed, 27 Jul 2016 14:38:11 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 45702
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{
+    "illusts": [
+        {
+            "id": 57928968, 
+            "title": "エミリア", 
+            "type": "illust", 
+            "image_urls": {
+                "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/07/16/12/13/10/57928968_p0_square1200.jpg", 
+                "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/16/12/13/10/57928968_p0_master1200.jpg", 
+                "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/07/16/12/13/10/57928968_p0_master1200.jpg"
+            }, 
+            "caption": "", 
+            "restrict": 0, 
+            "user": {
+                "id": 305765, 
+                "name": "Y.P", 
+                "account": "fri721028", 
+                "profile_image_urls": {
+                    "medium": "https://i4.pixiv.net/user-profile/img/2016/03/04/03/36/52/10618279_185e2feb159567d1883e794433f53e05_170.jpg"
+                }, 
+                "is_followed": false
+            }, 
+            "tags": [
+                {
+                    "name": "Re:ゼロから始める異世界生活"
+                }, 
+                {
+                    "name": "エミリア"
+                }, 
+                {
+                    "name": "エミリア(リゼロ)"
+                }, 
+                {
+                    "name": "EMT"
+                }, 
+                {
+                    "name": "リゼロ1000users入り"
+                }
+            ], 
+            "tools": [
+                "CLIP STUDIO PAINT"
+            ], 
+            "create_date": "2016-07-16T12:13:10+09:00", 
+            "page_count": 1, 
+            "width": 781, 
+            "height": 1100, 
+            "sanity_level": 2, 
+            "meta_single_page": {
+                "original_image_url": "https://i1.pixiv.net/img-original/img/2016/07/16/12/13/10/57928968_p0.jpg"
+            }, 
+            "meta_pages": [ ], 
+            "total_view": 13279, 
+            "total_bookmarks": 1726, 
+            "is_bookmarked": false, 
+            "visible": true
+        }, 
+        {
+            "id": 57913295, 
+            "title": "エミリア", 
+            "type": "illust", 
+            "image_urls": {
+                "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/07/18/20/05/29/57913295_p0_square1200.jpg", 
+                "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/18/20/05/29/57913295_p0_master1200.jpg", 
+                "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/07/18/20/05/29/57913295_p0_master1200.jpg"
+            }, 
+            "caption": "练习", 
+            "restrict": 0, 
+            "user": {
+                "id": 4831812, 
+                "name": "LTT1989", 
+                "account": "ltt_challenger", 
+                "profile_image_urls": {
+                    "medium": "https://i4.pixiv.net/user-profile/img/2015/03/02/00/11/21/9039211_f8e48724eae5ca31ea98af0833a4952e_170.jpg"
+                }, 
+                "is_followed": false
+            }, 
+            "tags": [
+                {
+                    "name": "Re:ゼロから始める異世界生活"
+                }, 
+                {
+                    "name": "エミリア"
+                }, 
+                {
+                    "name": "Emilia"
+                }, 
+                {
+                    "name": "リゼロ100users入り"
+                }, 
+                {
+                    "name": "EMT"
+                }
+            ], 
+            "tools": [
+                "Photoshop", 
+                "SAI"
+            ], 
+            "create_date": "2016-07-15T12:10:53+09:00", 
+            "page_count": 3, 
+            "width": 2500, 
+            "height": 3028, 
+            "sanity_level": 2, 
+            "meta_single_page": { }, 
+            "meta_pages": [
+                {
+                    "image_urls": {
+                        "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/07/18/20/05/29/57913295_p0_square1200.jpg", 
+                        "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/18/20/05/29/57913295_p0_master1200.jpg", 
+                        "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/07/18/20/05/29/57913295_p0_master1200.jpg", 
+                        "original": "https://i4.pixiv.net/img-original/img/2016/07/18/20/05/29/57913295_p0.jpg"
+                    }
+                }, 
+                {
+                    "image_urls": {
+                        "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/07/18/20/05/29/57913295_p1_square1200.jpg", 
+                        "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/18/20/05/29/57913295_p1_master1200.jpg", 
+                        "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/07/18/20/05/29/57913295_p1_master1200.jpg", 
+                        "original": "https://i4.pixiv.net/img-original/img/2016/07/18/20/05/29/57913295_p1.jpg"
+                    }
+                }, 
+                {
+                    "image_urls": {
+                        "square_medium": "https://i.pximg.net/c/360x360_70/img-master/img/2016/07/18/20/05/29/57913295_p2_square1200.jpg", 
+                        "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/18/20/05/29/57913295_p2_master1200.jpg", 
+                        "large": "https://i.pximg.net/c/600x1200_90/img-master/img/2016/07/18/20/05/29/57913295_p2_master1200.jpg", 
+                        "original": "https://i4.pixiv.net/img-original/img/2016/07/18/20/05/29/57913295_p2.jpg"
+                    }
+                }
+            ], 
+            "total_view": 3846, 
+            "total_bookmarks": 367, 
+            "is_bookmarked": false, 
+            "visible": true
+        }
+    ], 
+    "next_url": "https://app-api.pixiv.net/v1/search/illust?search_target=partial_match_for_tags&sort=date_desc&word=emt&filter=for_ios&offset=30"
+}
+~~~
+
+1. search_target: `partial_match_for_tags`标签部分一致; `exact_match_for_tags`标签完全一致; `title_and_caption`**标题说明文**
+1. sort: `date_desc`按更新顺序; `date_asc`按旧到新顺序
+1. duration: `within_last_day`最近1天; `within_last_week`最近一周; `within_last_month`最近1个月
 
 ### 搜索(旧版)
 
 1. 按照新顺序：`https://public-api.secure.pixiv.net/v1/search/works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&period=all&include_stats=true&page=1&order=desc&q=%E5%A5%B3%E3%81%AE%E5%AD%90&sort=date&profile_image_sizes=px_170x170%2Cpx_50x50&mode=exact_tag&include_sanity_level=true&per_page=30`
 1. 旧顺序：`https://public-api.secure.pixiv.net/v1/search/works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&period=all&include_stats=true&page=1&order=asc&q=%E5%A5%B3%E3%81%AE%E5%AD%90&sort=date&profile_image_sizes=px_170x170%2Cpx_50x50&mode=exact_tag&include_sanity_level=true&per_page=30`
 1. **人气顺序**：`https://public-api.secure.pixiv.net/v1/search/works.json?image_sizes=px_128x128%2Cpx_480mw%2Clarge&period=all&include_stats=true&page=1&order=desc&q=%E5%A5%B3%E3%81%AE%E5%AD%90&sort=popular&profile_image_sizes=px_170x170%2Cpx_50x50&mode=exact_tag&include_sanity_level=true&per_page=30`
+
+### 自动补全
+
+~~~
+GET https://app-api.pixiv.net/v1/search/autocomplete?word=emt HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.3.3
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
+Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Wed, 27 Jul 2016 14:36:45 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{"search_auto_complete_keywords":["EMT"]}
+~~~
