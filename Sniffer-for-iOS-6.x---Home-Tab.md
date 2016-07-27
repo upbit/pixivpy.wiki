@@ -23,8 +23,13 @@
 
 ### 为你推荐
 
+1. 登录`https://app-api.pixiv.net/v1/illust/recommended?content_type=illust&filter=for_ios&include_ranking_label=true`
+1. 非登录`https://app-api.pixiv.net/v1/illust/recommended-nologin?include_ranking_label=true&bookmark_illust_ids=53015970%2C58074319&content_type=illust&filter=for_ios`
+
+* 未登录使用`bookmark_illust_ids`传递收藏作品列表
+
 ~~~
-GET https://app-api.pixiv.net/v1/illust/recommended?content_type=illust&filter=for_ios&include_ranking_label=true HTTP/1.1
+GET https://app-api.pixiv.net/v1/illust/recommended-nologin?include_ranking_label=true&bookmark_illust_ids=53015970%2C58074319&content_type=illust&filter=for_ios HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
 Connection: keep-alive
