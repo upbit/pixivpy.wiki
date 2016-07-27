@@ -27,15 +27,14 @@
 GET https://app-api.pixiv.net/v1/illust/recommended?content_type=illust&filter=for_ios&include_ranking_label=true HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
-Accept-Encoding: gzip, deflate
 Connection: keep-alive
 Proxy-Connection: keep-alive
-App-OS-Version: 9.0.2
+App-OS-Version: 9.3.3
 App-OS: ios
-User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
-Authorization: Bearer NW--szFMmKc6DuLtXI7tc6y2p3absiP3EqjUbasCy0k
-App-Version: 6.0.4
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
 Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
 
 HTTP/1.1 200 OK
 Server: nginx
@@ -106,5 +105,50 @@ Vary: Accept-Encoding
             "visible": true
         }
     }
+}
+~~~
+
+### Spotlight articles
+
+~~~
+GET https://app-api.pixiv.net/v1/spotlight/articles?category=all HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.3.3
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.8 (iOS 9.3.3; iPhone6,1)
+Accept-Language: zh-cn
+App-Version: 6.0.8
+Accept-Encoding: gzip, deflate
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Wed, 27 Jul 2016 14:30:57 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 3676
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{
+    "spotlight_articles": [
+        {
+            "id": 1514, 
+            "title": "全世界都在玩精灵宝可梦！精灵宝可梦GO的同人作品特辑", 
+            "thumbnail": "https://i.pximg.net/c/540x540_70/img-master/img/2016/07/24/19/16/09/58067143_p0_master1200.jpg", 
+            "article_url": "http://www.pixivision.net/zh/a/1514", 
+            "publish_date": "2016-07-26T18:00:00+09:00"
+        }, 
+        {
+            "id": 1510, 
+            "title": "蕾丝的简单画法•可用于背景或线条的免费素材", 
+            "thumbnail": "https://i.pximg.net/c/540x540_70/img-master/img/2011/02/02/00/26/02/16341408_p0_master1200.jpg", 
+            "article_url": "http://www.pixivision.net/zh/a/1510", 
+            "publish_date": "2016-07-25T18:00:00+09:00"
+        }
+    ], 
+    "next_url": "https://app-api.pixiv.net/v1/spotlight/articles?category=all&offset=10"
 }
 ~~~
