@@ -478,5 +478,5 @@ Connection: keep-alive
 X-Content-Type-Options: nosniff
 Vary: Accept-Encoding
 
-{"bookmark_tags":[{"name":"Fate\/GO","count":1}],"next_url":null}
+{"bookmark_tags":[{"name":"Fate\/GO","count":1}],"next_url":"https:\/\/app-api.pixiv.net\/v1\/user\/bookmark-tags\/illust?restrict=public\u0026offset=30"}}
 ~~~
