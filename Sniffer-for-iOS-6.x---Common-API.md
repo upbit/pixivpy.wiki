@@ -350,19 +350,19 @@ Vary: Accept-Encoding
 POST https://app-api.pixiv.net/v1/illust/bookmark/add HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
-Authorization: Bearer G77rhaOdFC0wpRJSWHUFNYuOiOX2yClTCxtVnHRJ-CU
+Authorization: Bearer _ipCL1s-lLIMFC1gKoMkVB_h_rMmVQd8WgPIXIVx0g8
 App-Version: 6.0.9
 Proxy-Connection: keep-alive
 App-OS: ios
 Accept-Language: zh-cn
 Accept-Encoding: gzip, deflate
 Content-Type: application/x-www-form-urlencoded
-Content-Length: 45
+Content-Length: 49
 User-Agent: PixivIOSApp/6.0.9 (iOS 9.3.3; iPhone6,1)
 Connection: keep-alive
 App-OS-Version: 9.3.3
 
-tags=R-18&illust_id=58373175&restrict=private
+tags=Fate%2FGO&illust_id=58332609&restrict=public
 
 HTTP/1.1 200 OK
 Server: nginx
