@@ -350,23 +350,23 @@ Vary: Accept-Encoding
 POST https://app-api.pixiv.net/v1/illust/bookmark/add HTTP/1.1
 Host: app-api.pixiv.net
 Accept: */*
-Authorization: Bearer 5i5Xdt-nPdSvmlkkdJpi9mG09dX0eTUa24zGBC20oSo
-App-Version: 6.0.4
+Authorization: Bearer G77rhaOdFC0wpRJSWHUFNYuOiOX2yClTCxtVnHRJ-CU
+App-Version: 6.0.9
 Proxy-Connection: keep-alive
 App-OS: ios
 Accept-Language: zh-cn
 Accept-Encoding: gzip, deflate
 Content-Type: application/x-www-form-urlencoded
-Content-Length: 34
-User-Agent: PixivIOSApp/6.0.4 (iOS 9.0.2; iPhone6,1)
+Content-Length: 45
+User-Agent: PixivIOSApp/6.0.9 (iOS 9.3.3; iPhone6,1)
 Connection: keep-alive
-App-OS-Version: 9.0.2
+App-OS-Version: 9.3.3
 
-illust_id=57065990&restrict=public
+tags=R-18&illust_id=58373175&restrict=private
 
 HTTP/1.1 200 OK
 Server: nginx
-Date: Mon, 11 Jul 2016 15:09:43 GMT
+Date: Thu, 11 Aug 2016 15:09:44 GMT
 Content-Type: application/json; charset=utf-8
 Content-Length: 2
 Connection: keep-alive
