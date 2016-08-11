@@ -405,3 +405,50 @@ Vary: Accept-Encoding
 
 {}
 ~~~
+
+# 收藏长按
+
+~~~
+GET https://app-api.pixiv.net/v2/illust/bookmark/detail?illust_id=58373175 HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.3.3
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.9 (iOS 9.3.3; iPhone6,1)
+Authorization: Bearer G77rhaOdFC0wpRJSWHUFNYuOiOX2yClTCxtVnHRJ-CU
+App-Version: 6.0.9
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Thu, 11 Aug 2016 15:06:54 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 615
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{
+    "bookmark_detail": {
+        "is_bookmarked": false, 
+        "tags": [
+            {
+                "name": "艦隊これくしょん", 
+                "is_registered": false
+            }, 
+            {
+                "name": "艦これ", 
+                "is_registered": false
+            }, 
+            {
+                "name": "艦これ500users入り", 
+                "is_registered": false
+            }
+        ], 
+        "restrict": "public"
+    }
+}
+~~~
