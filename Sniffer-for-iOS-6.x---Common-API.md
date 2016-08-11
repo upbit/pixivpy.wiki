@@ -452,3 +452,31 @@ Vary: Accept-Encoding
     }
 }
 ~~~
+
+## 查询收藏筛选列表
+
+~~~
+GET https://app-api.pixiv.net/v1/user/bookmark-tags/illust?restrict=public HTTP/1.1
+Host: app-api.pixiv.net
+Accept: */*
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Proxy-Connection: keep-alive
+App-OS-Version: 9.3.3
+App-OS: ios
+User-Agent: PixivIOSApp/6.0.9 (iOS 9.3.3; iPhone6,1)
+Authorization: Bearer _ipCL1s-lLIMFC1gKoMkVB_h_rMmVQd8WgPIXIVx0g8
+App-Version: 6.0.9
+Accept-Language: zh-cn
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Thu, 11 Aug 2016 15:14:54 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 65
+Connection: keep-alive
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+
+{"bookmark_tags":[{"name":"Fate\/GO","count":1}],"next_url":null}
+~~~
