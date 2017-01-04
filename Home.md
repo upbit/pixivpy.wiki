@@ -1,5 +1,10 @@
 Welcome to the pixivpy wiki!
 
+## Example
+
+* [demo.py](https://github.com/upbit/pixivpy/blob/master/demo.py): API example and test
+* [download_illusts.py](https://github.com/upbit/pixivpy/blob/master/download_illusts.py): illusts download example
+
 ## TO-DO
 
 ### 5.x API
