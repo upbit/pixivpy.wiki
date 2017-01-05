@@ -72,7 +72,7 @@ PS：近期恶意用户略多，故暂不接受好友申请，见谅。",
 }
 ~~~
 
-### 用户 - 收藏列表
+### 用户 - 插画列表
 
 ~~~
 GET https://app-api.pixiv.net/v1/user/illusts?user_id=660788&filter=for_ios&type=illust&offset=30 HTTP/1.1
