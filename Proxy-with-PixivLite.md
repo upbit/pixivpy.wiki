@@ -45,7 +45,7 @@ Accept-Language: zh-Hans-CN;q=1.0
 Content-Length: 233
 Accept-Encoding: gzip;q=1.0, compress;q=0.5
 
-agent=PixivIOSApp/7.4.7%20%28iOS%2012.2%3B%20iPhone7%2C1%29&device_token=设备token&password=密码&username=用户名&x-client-hash=81aa57bf6a1de2895224dd657e084592&x-client-time=2019-04-27T16%3A25%3A24%2B08%3A00
+agent=PixivIOSApp/7.4.7%20%28iOS%2012.2%3B%20iPhone7%2C1%29&device_token=ab128762c456a87c0e9efa268c71bfad3&password=password&username=username&x-client-hash=81aa57bf6a1de2895224dd657e084592&x-client-time=2019-04-27T16%3A25%3A24%2B08%3A00
 ```
 
 ## 上传用户名密码
@@ -62,5 +62,11 @@ Accept-Language: zh-Hans-CN;q=1.0
 Content-Length: 110
 Accept-Encoding: gzip;q=1.0, compress;q=0.5
 
-account=用户名&device_token=设备号&email=邮箱&is_quick=0&password=密码
+account=username&device_token=ab128762c456a87c0e9efa268c71bfad3&email=ubipix26@126.com&is_quick=0&password=password
 ```
+
+***
+
+
+
+
