@@ -67,6 +67,23 @@ account=username&device_token=ab128762c456a87c0e9efa268c71bfad3&email=ubipix26@1
 
 ***
 
+## 榜单接口
 
+```
+GET http://app-api.pixivlite.com/v1/illust/ranking?filter=for_ios&mode=day HTTP/1.1
+Host: app-api.pixivlite.com
+app-version: 7.4.7
+Authorization: Bearer <Bearer Token>
+Connection: keep-alive
+x-client-time: 2019-04-27T16:25:24+08:00
+app-os: ios
+x-client-hash: 81aa57bf6a1de2895224dd657e084592
+Accept-Encoding: gzip, deflate
+Accept: */*
+Accept-Language: zh-cn
+User-Agent: PixivIOSApp/7.4.7 (iOS 12.2; iPhone7,1)
+Connection: keep-alive
+app-os-version: 12.2
+```
 
-
+从接口看基本就是代理，应该大部分AppAPI都是可以直接用的（待验证）
