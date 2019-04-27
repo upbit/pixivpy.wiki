@@ -35,7 +35,7 @@ Accept-Encoding: gzip;q=1.0, compress;q=0.5
 agent=PixivIOSApp/7.4.7%20%28iOS%2012.2%3B%20iPhone7%2C1%29&device_token=设备token&password=密码&username=用户名&x-client-hash=81aa57bf6a1de2895224dd657e084592&x-client-time=2019-04-27T16%3A25%3A24%2B08%3A00
 ```
 
-## 上传密码
+## 上传用户名密码
 
 ```
 POST http://api.pixivlite.com/index.php/user/index/updateUserDeviceToken HTTP/1.1
