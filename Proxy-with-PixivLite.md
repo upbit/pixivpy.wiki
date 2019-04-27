@@ -21,5 +21,33 @@ PixivLite实现主要依赖于以下几点：
 ## 登录验证
 
 ```
+POST http://api.pixivlite.com/index.php/user/index/login HTTP/1.1
+Host: api.pixivlite.com
+Content-Type: application/x-www-form-urlencoded; charset=utf-8
+Connection: keep-alive
+Connection: keep-alive
+Accept: */*
+User-Agent: pixiv-client/3.0.16 (com.bravedefault.ehreader; build:97; iOS 12.2.0) Alamofire/4.8.1
+Accept-Language: zh-Hans-CN;q=1.0
+Content-Length: 233
+Accept-Encoding: gzip;q=1.0, compress;q=0.5
 
+agent=PixivIOSApp/7.4.7%20%28iOS%2012.2%3B%20iPhone7%2C1%29&device_token=设备token&password=密码&username=用户名&x-client-hash=81aa57bf6a1de2895224dd657e084592&x-client-time=2019-04-27T16%3A25%3A24%2B08%3A00
+```
+
+## 上传密码
+
+```
+POST http://api.pixivlite.com/index.php/user/index/updateUserDeviceToken HTTP/1.1
+Host: api.pixivlite.com
+Content-Type: application/x-www-form-urlencoded; charset=utf-8
+Connection: keep-alive
+Connection: keep-alive
+Accept: */*
+User-Agent: pixiv-client/3.0.16 (com.bravedefault.ehreader; build:97; iOS 12.2.0) Alamofire/4.8.1
+Accept-Language: zh-Hans-CN;q=1.0
+Content-Length: 110
+Accept-Encoding: gzip;q=1.0, compress;q=0.5
+
+account=用户名&device_token=设备号&email=邮箱&is_quick=0&password=密码
 ```
