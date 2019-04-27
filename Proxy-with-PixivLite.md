@@ -2,7 +2,7 @@
 
 PixivLite实现主要依赖于以下几点：
 
-> 1. 通过 http://api.pixivlite.com/index.php/index/index/config 查询各P站服务的实际IP(实际看主要是`i.pximg.net`)
+> 1. 通过 http://api.pixivlite.com/index.php/index/index/config 查询各P站服务的DNS(然而并没有看出来哪里用了)
 > 2. 通过`app.pixivlite.com/index.php`进行鉴权代理(非常不安全，帐号密码都是明文发送的，见下**查询用户名密码**)
 > 3. 通过`app-api.pixivlite.com`代理各种AppAPI
 
