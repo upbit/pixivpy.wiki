@@ -23,3 +23,7 @@ Welcome to the pixivpy wiki!
 - [x] [Sniffer for iOS 6.x - My Tab](./Sniffer-for-iOS-6.x---My-Tab)
 - [x] [Release iOS 6.0.x / app-api](https://github.com/upbit/pixivpy/blob/master/pixivpy3/api.py#L395)
 - [ ] [Sniffer for iOS 6.x - v2 endpoints](https://github.com/upbit/pixivpy/wiki/Sniffer-for-6.x-API-v2-endpoints)
+
+### Proxy API
+
+- [x] [Proxy with PixivLite](https://github.com/upbit/pixivpy/wiki/Proxy-with-PixivLite)
