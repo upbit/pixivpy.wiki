@@ -16,7 +16,20 @@ PixivLite实现主要依赖于以下几点：
 1. 浏览作品: http://app-api.pixivlite.com/v1/walkthrough/illusts
 1. 查询用户名密码: http://api.pixivlite.com/index.php/user/index/getDeviceToken?account=username
 
-最后这个接口很无语，登录一次后你的账号名密码，可以明文的从这个接口获取到
+最后这个接口很无语，登录一次后你的账号名密码，可以明文的从这个接口获取到(当然，里面的内容是我乱写的)：
+
+```
+{
+  id: 87821,
+  account: "username",
+  email: "ubipix26@126.com",
+  device_token: "ab128762c456a87c0e9efa268c71bfad3",
+  create_time: 1556355925,
+  update_time: null,
+  password: "password",
+  is_quick: 0
+}
+```
 
 ## 登录验证
 
