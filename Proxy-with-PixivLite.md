@@ -87,3 +87,32 @@ app-os-version: 12.2
 ```
 
 从接口看基本就是代理，应该大部分AppAPI都是可以直接用的（待验证）
+
+## CDN请求
+
+```
+GET https://i.pximg.net/c/540x540_70/img-master/img/2018/07/22/00/00/19/69797030_p0_master1200.jpg HTTP/1.1
+Host: i.pximg.net
+Connection: keep-alive
+Accept: */*
+User-Agent: PixivAndroidApp/5.0.118 (Android 6.0; NEM-TL00H)
+Referer: https://app-api.pixiv.net/
+Accept-Language: zh-cn
+Accept-Encoding: br, gzip, deflate
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sat, 27 Apr 2019 08:26:36 GMT
+Content-Type: image/jpeg
+Content-Length: 48676
+Connection: keep-alive
+Cache-Control: max-age=31536000
+Expires: Sat, 11 Apr 2020 12:16:47 GMT
+Last-Modified: Sat, 21 Jul 2018 15:00:19 GMT
+Via: http/1.1 f011 (second), http/1.1 f011 (second)
+X-Content-Type-Options: nosniff
+Age: 616064
+Accept-Ranges: bytes
+
+...
+```
