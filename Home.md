@@ -1,5 +1,9 @@
 Welcome to the pixivpy wiki!
 
+## BUG fix install
+
+`pip install git+https://github.com/upbit/pixivpy.git`
+
 ## Example
 
 * [demo.py](https://github.com/upbit/pixivpy/blob/master/demo.py): API example and test
