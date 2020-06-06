@@ -88,6 +88,24 @@ Vary: Accept-Encoding
 }
 ~~~
 
+novel
+
+~~~
+GET https://app-api.pixiv.net/v1/trending-tags/novel?filter=for_ios HTTP/1.1
+Host: app-api.pixiv.net
+Authorization: Bearer CCMgJjuPye92JAMRyA3B89MZNGwnKzRR7LLKOvPIXJM
+App-Version: 7.8.1
+X-Client-Time: 2020-06-06T09:05:19+08:00
+App-OS: ios
+X-Client-Hash: 9f30b5874120bd3d9cdcf993a3023756
+Accept-Encoding: br, gzip, deflate
+Accept-Language: zh-cn
+Accept: */*
+User-Agent: PixivIOSApp/7.8.1 (iOS 12.2; iPhone7,1)
+Connection: keep-alive
+App-OS-Version: 12.2
+~~~
+
 ### 搜索 - 少女
 
 ~~~
@@ -252,6 +270,103 @@ Vary: Accept-Encoding
 ~~~
 
 1. search_target: `partial_match_for_tags`标签部分一致; `exact_match_for_tags`标签完全一致; `title_and_caption`**标题说明文**
+1. sort: `date_desc`按更新顺序; `date_asc`按旧到新顺序
+1. duration: `within_last_day`最近1天; `within_last_week`最近一周; `within_last_month`最近1个月
+
+### 搜索 - novel
+
+~~~
+GET https://app-api.pixiv.net/v1/search/novel?merge_plain_keyword_results=true&search_target=partial_match_for_tags&include_translated_tag_results=true&sort=date_desc&word=%E9%95%B7%E6%89%8B%E8%A2%8B HTTP/1.1
+Host: app-api.pixiv.net
+Authorization: Bearer CCMgJjuPye92JAMRyA3B89MZNGwnKzRR7LLKOvPIXJM
+App-Version: 7.8.1
+X-Client-Time: 2020-06-06T09:09:48+08:00
+App-OS: ios
+X-Client-Hash: 7af266cfbeda74c3068de982d0532254
+Accept-Encoding: br, gzip, deflate
+Accept-Language: zh-cn
+Accept: */*
+User-Agent: PixivIOSApp/7.8.1 (iOS 12.2; iPhone7,1)
+Connection: keep-alive
+App-OS-Version: 12.2
+
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sat, 06 Jun 2020 01:09:49 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 52931
+Connection: keep-alive
+X-UserId: 7314824
+Vary: X-UserId,Accept-Encoding
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000
+
+{
+  "novels": [
+    {
+      "id": 8869229,
+      "title": "長手袋を外す日",
+      "caption": "いつかは来てしまうその日。<br /><br />Pawooにて、#pawoo_one_work という22時からの1時間で何かしようという企画と、<br />#500字以内ss という縛りの中で、<br />Pawooの企画、#ワンドロ にも参加して、 <br />#長手袋　というお題にて、書いたものです。",
+      "restrict": 0,
+      "x_restrict": 0,
+      "is_original": true,
+      "image_urls": {
+        "square_medium": "https://s.pximg.net/common/images/novel_thumb/novel_thumb_8_128x128.jpg",
+        "medium": "https://s.pximg.net/common/images/novel_thumb/novel_thumb_8_176mw.jpg",
+        "large": "https://s.pximg.net/common/images/novel_thumb/novel_thumb_8_240mw.jpg"
+      },
+      "create_date": "2017-11-03T22:40:16+09:00",
+      "tags": [
+        {
+          "name": "掌編",
+          "translated_name": null,
+          "added_by_uploaded_user": true
+        },
+        {
+          "name": "オリジナル",
+          "translated_name": "原创",
+          "added_by_uploaded_user": true
+        },
+        {
+          "name": "長手袋",
+          "translated_name": "长手套",
+          "added_by_uploaded_user": true
+        },
+        {
+          "name": "メイド",
+          "translated_name": "女仆",
+          "added_by_uploaded_user": true
+        }
+      ],
+      "page_count": 1,
+      "text_length": 453,
+      "user": {
+        "id": 14347270,
+        "name": "大場さやか",
+        "account": "sayakaya",
+        "profile_image_urls": {
+          "medium": "https://i.pximg.net/user-profile/img/2015/05/27/20/41/45/9417457_39654c1d1247156e3e1a850ee08127ec_170.jpg"
+        },
+        "is_followed": false
+      },
+      "series": {},
+      "is_bookmarked": false,
+      "total_bookmarks": 2,
+      "total_view": 537,
+      "visible": true,
+      "total_comments": 0,
+      "is_muted": false,
+      "is_mypixiv_only": false,
+      "is_x_restricted": false
+    }
+  ],
+  "next_url": null,
+  "search_span_limit": 31536000
+}
+~~~
+
+1. search_target: `partial_match_for_tags`标签部分一致; `exact_match_for_tags`标签完全一致; `title_and_caption`**标题说明文**
+1. 特殊的，当`partial_match_for_tags`时：`merge_plain_keyword_results=true&include_translated_tag_results=true`
 1. sort: `date_desc`按更新顺序; `date_asc`按旧到新顺序
 1. duration: `within_last_day`最近1天; `within_last_week`最近一周; `within_last_month`最近1个月
 
