@@ -278,11 +278,8 @@ Vary: Accept-Encoding
 ~~~
 GET https://app-api.pixiv.net/v1/search/novel?merge_plain_keyword_results=true&search_target=partial_match_for_tags&include_translated_tag_results=true&sort=date_desc&word=%E9%95%B7%E6%89%8B%E8%A2%8B HTTP/1.1
 Host: app-api.pixiv.net
-Authorization: Bearer CCMgJjuPye92JAMRyA3B89MZNGwnKzRR7LLKOvPIXJM
 App-Version: 7.8.1
-X-Client-Time: 2020-06-06T09:09:48+08:00
 App-OS: ios
-X-Client-Hash: 7af266cfbeda74c3068de982d0532254
 Accept-Encoding: br, gzip, deflate
 Accept-Language: zh-cn
 Accept: */*
