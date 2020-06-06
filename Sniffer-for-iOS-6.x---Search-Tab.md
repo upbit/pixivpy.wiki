@@ -276,7 +276,7 @@ Vary: Accept-Encoding
 ### 搜索 - novel
 
 ~~~
-GET https://app-api.pixiv.net/v1/search/novel?merge_plain_keyword_results=true&search_target=partial_match_for_tags&include_translated_tag_results=true&sort=date_desc&word=%E9%95%B7%E6%89%8B%E8%A2%8B HTTP/1.1
+GET /v1/search/novel?search_target=text&sort=date_desc&word=%E9%A2%A8%E6%99%AF&include_translated_tag_results=true&merge_plain_keyword_results=true HTTP/1.1
 Host: app-api.pixiv.net
 App-Version: 7.8.1
 App-OS: ios
@@ -360,12 +360,15 @@ Strict-Transport-Security: max-age=31536000
   "next_url": null,
   "search_span_limit": 31536000
 }
+
+# 24小时
+GET /v1/search/novel?include_translated_tag_results=true&end_date=2020-06-05&start_date=2020-06-05&sort=date_desc&merge_plain_keyword_results=true&search_target=keyword&word=%E9%A2%A8%E6%99%AF HTTP/1.1
 ~~~
 
-1. search_target: `partial_match_for_tags`标签部分一致; `exact_match_for_tags`标签完全一致; `title_and_caption`**标题说明文**
-1. 特殊的，当`partial_match_for_tags`时：`merge_plain_keyword_results=true&include_translated_tag_results=true`
+1. search_target: `partial_match_for_tags`标签部分一致; `exact_match_for_tags`标签完全一致; `text`**正文**; `keyword`**关键词**
+1. 特殊的，所有请求都带上了：`merge_plain_keyword_results=true&include_translated_tag_results=true`
 1. sort: `date_desc`按更新顺序; `date_asc`按旧到新顺序
-1. duration: `within_last_day`最近1天; `within_last_week`最近一周; `within_last_month`最近1个月
+1. `start_date`和`end_date`：设定筛选时间，最长1年
 
 ### 搜索(旧版)
 
