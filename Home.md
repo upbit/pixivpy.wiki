@@ -9,6 +9,11 @@ Welcome to the pixivpy wiki!
 * [demo.py](https://github.com/upbit/pixivpy/blob/master/demo.py): API example and test
 * [download_illusts.py](https://github.com/upbit/pixivpy/blob/master/download_illusts.py): illusts download example
 
+## Installation
+
+* Install the Windows installer - [pixivpy-3.5.10-py2-none-any.exe](https://linkify.me/mMTClG8)
+
+
 ## TO-DO
 
 ### 5.x API
