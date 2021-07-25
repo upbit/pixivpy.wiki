@@ -7,23 +7,18 @@
 
 ## Stable Version (1.5.2)
 
-<a href="https://linkify.me/DmEvqY5"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/DmEvqY5">Pixivpy for Windows</a>
+<a href="https://linkify.me/Yh8Cw2A"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/Yh8Cw2A">Pixivpy for Windows</a>
 
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg">Pixivpy for Mac</a>
+<a href="https://linkify.me/Yh8Cw2A"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/Yh8Cw2A">Pixivpy for Mac</a>
 
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar">Pixivpy jar (Unix, Windows, etc.)</a>
+<a href="https://linkify.me/Yh8Cw2A"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/Yh8Cw2A">Pixivpy jar (Unix, Windows, etc.)</a>
 
 
 Pixivpy requires Java: [download Java here](https://java.com/en/download/)
 
 **On Windows, be sure to download 64-bit Java**: [direct link here](http://javadl.oracle.com/webapps/download/AutoDL?BundleId=218833_e9e7ea248e2c4826b92b3f075a80e441)
-
-
-## Installation
-
-#### Current Stable Release: [pixivpy-3.5.10-py2-none-any.exe](https://linkify.me/mMTClG8)
 
 
 ## TO-DO
