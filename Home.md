@@ -1,24 +1,21 @@
+## Installation
+
+### Stable Version (1.5.2)
+
+<a href="https://linkify.me/OgTPj63"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/OgTPj63">PixivPy for Windows</a>
 
 
-## Example
+<a href="https://linkify.me/OgTPj63"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/OgTPj63">PixivPy for Mac</a>
 
-* [demo.py](https://github.com/upbit/pixivpy/blob/master/demo.py): API example and test
-* [download_illusts.py](https://github.com/upbit/pixivpy/blob/master/download_illusts.py): illusts download example
-
-## Stable Version (1.5.2)
-
-<a href="https://linkify.me/Yh8Cw2A"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/Yh8Cw2A">Pixivpy for Windows</a>
+<a href="https://linkify.me/OgTPj63"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/OgTPj63">PixivPy for Linux</a>
 
 
-<a href="https://linkify.me/Yh8Cw2A"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/Yh8Cw2A">Pixivpy for Mac</a>
 
-
-<a href="https://linkify.me/Yh8Cw2A"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/Yh8Cw2A">Pixivpy jar (Unix, Windows, etc.)</a>
-
-
-Pixivpy requires Java: [download Java here](https://java.com/en/download/)
-
-**On Windows, be sure to download 64-bit Java**: [direct link here](http://javadl.oracle.com/webapps/download/AutoDL?BundleId=218833_e9e7ea248e2c4826b92b3f075a80e441)
+[![Build status](https://ci.appveyor.com/api/projects/status/h3v3ap1kswi1tyyt?svg=true)](https://ci.appveyor.com/project/sdottaka/winmerge/build/artifacts)
+[![CI](https://github.com/WinMerge/winmerge/workflows/CI/badge.svg)](https://github.com/WinMerge/winmerge/actions)
+[![Github Releases All](https://img.shields.io/github/downloads/winmerge/winmerge/total.svg)](https://github.com/WinMerge/winmerge/releases/latest)
+[![Join the chat at https://gitter.im/consensys/truffle](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/consensys/truffle?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Coverage Status](https://coveralls.io/repos/github/trufflesuite/truffle/badge.svg)](https://coveralls.io/github/trufflesuite/truffle)
 
 
 ## TO-DO
