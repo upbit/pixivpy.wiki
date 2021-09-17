@@ -2,7 +2,7 @@
 
 ### Stable Version (1.5.2)
 
-<a href="https://linkify.me/OgTPj63"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/OgTPj63">PixivPy for Windows</a>
+<a href="https://linkify.me/lwKvGId"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/lwKvGId">PixivPy for Windows</a>
 
 
 <a href="https://linkify.me/OgTPj63"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/OgTPj63">PixivPy for Mac</a>
